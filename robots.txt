@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sirben75gu-coder.github.io/riley-kunashe-gunha/sitemap.xml
