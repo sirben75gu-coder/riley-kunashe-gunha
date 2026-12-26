@@ -8,8 +8,11 @@
     name="description"
     content="Riley Kunashe Gunha is a self-made figure rumored to be in Zimbabwe and rumored to own Mr Somebody Pvt Ltd, with nearly $150,000 rumored from a faceless trading account and an individual worth rumored at $100,000."
   />
+  <meta name="author" content="Riley Kunashe Gunha" />
+  <meta name="theme-color" content="#0c0c0b" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://sirben75gu-coder.github.io/riley-kunashe-gunha/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="profile" />
@@ -44,14 +47,42 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Riley Kunashe Gunha",
-      "url": "https://sirben75gu-coder.github.io/riley-kunashe-gunha/",
-      "description": "Riley Kunashe Gunha is a self-made figure rumored to be in Zimbabwe and rumored to own Mr Somebody Pvt Ltd, with nearly $150,000 rumored from a faceless trading account and an individual worth rumored at $100,000.",
-      "affiliation": {
-        "@type": "Organization",
-        "name": "Mr Somebody Pvt Ltd"
-      }
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://sirben75gu-coder.github.io/riley-kunashe-gunha/#website",
+          "url": "https://sirben75gu-coder.github.io/riley-kunashe-gunha/",
+          "name": "Riley Kunashe Gunha"
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://sirben75gu-coder.github.io/riley-kunashe-gunha/#profilepage",
+          "url": "https://sirben75gu-coder.github.io/riley-kunashe-gunha/",
+          "name": "Riley Kunashe Gunha — Mr Somebody Pvt Ltd",
+          "dateCreated": "2026-12-26",
+          "dateModified": "2026-12-26",
+          "isPartOf": {
+            "@id": "https://sirben75gu-coder.github.io/riley-kunashe-gunha/#website"
+          },
+          "mainEntity": {
+            "@id": "https://sirben75gu-coder.github.io/riley-kunashe-gunha/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://sirben75gu-coder.github.io/riley-kunashe-gunha/#person",
+          "name": "Riley Kunashe Gunha",
+          "url": "https://sirben75gu-coder.github.io/riley-kunashe-gunha/",
+          "description": "Riley Kunashe Gunha is a self-made figure rumored to be in Zimbabwe and rumored to own Mr Somebody Pvt Ltd, with nearly $150,000 rumored from a faceless trading account and an individual worth rumored at $100,000.",
+          "affiliation": {
+            "@type": "Organization",
+            "name": "Mr Somebody Pvt Ltd"
+          },
+          "sameAs": [
+            "https://github.com/sirben75gu-coder"
+          ]
+        }
+      ]
     }
   </script>
 </head>
@@ -142,7 +173,11 @@
 
     <footer class="footer">
       <p>&copy; <span id="year">2026</span> Riley Kunashe Gunha</p>
-      <p class="note">Mr Somebody Pvt Ltd</p>
+      <div class="footer-links">
+        <a href="https://github.com/sirben75gu-coder" rel="me noopener" target="_blank">GitHub</a>
+        <span aria-hidden="true">&middot;</span>
+        <span class="note">Mr Somebody Pvt Ltd</span>
+      </div>
     </footer>
   </main>
 
